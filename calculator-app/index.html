@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <!-- Load Tailwind CSS CDN for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to the custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1 class="text-xl text-white font-bold mb-4 text-center">Basic Calculator</h1>
+        <!-- Calculator Display -->
+        <div id="display">
+            <div id="history"></div>
+            <div id="current-operand">0</div>
+        </div>
+
+        <!-- Calculator Buttons Grid -->
+        <div class="grid grid-cols-4 gap-2">
+
+            <!-- Row 1: Special & Operators -->
+            <button id="clear-all" class="calc-button special-button" data-key="a">AC</button>
+            <button id="clear-entry" class="calc-button special-button" data-key="c">C</button>
+            <button id="percent" class="calc-button special-button" data-key="%">%</button>
+            <button class="calc-button operator-button" data-operator="/" data-key="/">&divide;</button>
+
+            <!-- Row 2: Numbers & Operator -->
+            <button class="calc-button number-button" data-number="7" data-key="7">7</button>
+            <button class="calc-button number-button" data-number="8" data-key="8">8</button>
+            <button class="calc-button number-button" data-number="9" data-key="9">9</button>
+            <button class="calc-button operator-button" data-operator="*" data-key="*">&times;</button>
+
+            <!-- Row 3: Numbers & Operator -->
+            <button class="calc-button number-button" data-number="4" data-key="4">4</button>
+            <button class="calc-button number-button" data-number="5" data-key="5">5</button>
+            <button class="calc-button number-button" data-number="6" data-key="6">6</button>
+            <button class="calc-button operator-button" data-operator="-" data-key="-">-</button>
+
+            <!-- Row 4: Numbers & Operator -->
+            <button class="calc-button number-button" data-number="1" data-key="1">1</button>
+            <button class="calc-button number-button" data-number="2" data-key="2">2</button>
+            <button class="calc-button number-button" data-number="3" data-key="3">3</button>
+            <button class="calc-button operator-button" data-operator="+" data-key="+">+</button>
+
+            <!-- Row 5: Numbers, Decimal & Equals -->
+            <button class="calc-button number-button" data-number="0" data-key="0" style="grid-column: span 2;">0</button>
+            <button id="decimal" class="calc-button" data-key=".">.</button>
+            <button id="equals" class="calc-button" data-key="Enter">=</button>
+        </div>
+    </div>
+
+    <!-- Link to the JavaScript logic -->
+    <script src="script.js"></script>
+</body>
+</html>

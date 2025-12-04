@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Weather App</h1>
+
+    <form id="search-form" aria-label="Search city">
+      <input id="city-input" type="search" placeholder="Enter city name" required />
+      <button id="search-btn" type="submit">Search</button>
+    </form>
+
+    <div id="error" role="alert" aria-live="polite"></div>
+
+    <section id="weather-card" class="card hidden" aria-live="polite">
+      <div class="card-header">
+        <h2 id="city-name"></h2>
+        <p id="description" class="muted"></p>
+      </div>
+
+      <div class="card-body">
+        <div class="temp-block">
+          <div id="temp" class="temp"></div>
+          <div id="feels" class="muted small"></div>
+        </div>
+
+        <div class="details">
+          <div>Humidity: <span id="humidity"></span>%</div>
+          <div>Wind: <span id="wind"></span> m/s</div>
+          <div>Pressure: <span id="pressure"></span> hPa</div>
+        </div>
+
+        <img id="icon" alt="" />
+      </div>
+
+      <div class="card-footer muted small">Powered by OpenWeatherMap</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

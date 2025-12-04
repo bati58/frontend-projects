@@ -1,0 +1,105 @@
+
+/* Custom styles for aesthetic and responsive design */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #121212; /* Dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem;
+}
+/* Calculator container layout */
+.calculator {
+    width: 100%;
+    max-width: 400px; /* Max width for desktop/tablet */
+    background-color: #1e1e1e; /* Slightly lighter dark background for the calculator */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border-radius: 1.5rem; /* More rounded corners */
+    padding: 1.5rem;
+}
+/* Display screen styling */
+#display {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    font-size: 3.5rem; /* Larger font for main result */
+    min-height: 100px;
+    text-align: right;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.75rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    line-height: 1.2;
+}
+/* History text */
+#history {
+    font-size: 1.25rem;
+    color: #b0b0b0; /* Lighter color for secondary text */
+    min-height: 20px;
+    opacity: 0.8;
+    margin-bottom: 0.25rem;
+}
+/* Button styling */
+.calc-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px; /* Uniform height */
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 1rem;
+    transition: all 0.15s ease-in-out;
+    user-select: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+/* Number/Clear/Decimal buttons */
+.number-button, #decimal {
+    background-color: #3a3a3a;
+    color: #ffffff;
+}
+.number-button:hover, #decimal:hover {
+    background-color: #4a4a4a;
+}
+/* Operator buttons (+, -, *, /) */
+.operator-button {
+    background-color: #ff9500; /* Orange accent */
+    color: #ffffff;
+}
+.operator-button:hover {
+    background-color: #ffb547;
+}
+/* Special buttons (AC, C) */
+.special-button {
+    background-color: #6a6a6a;
+    color: #ffffff;
+}
+.special-button:hover {
+    background-color: #7a7a7a;
+}
+/* Equals button */
+#equals {
+    background-color: #4CAF50; /* Green accent */
+    color: #ffffff;
+    grid-column: span 2; /* Span two columns */
+}
+#equals:hover {
+    background-color: #6aab6d;
+}
+/* Active state for operators */
+.active-operator {
+    background-color: #ffffff !important;
+    color: #ff9500 !important;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive grid adjustment for smaller screens */
+.grid-cols-4 > div {
+    margin: 0.5rem;
+}
